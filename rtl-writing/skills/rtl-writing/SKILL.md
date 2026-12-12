@@ -43,10 +43,10 @@ The last word before the final punctuation must be right-to-left too.
 
 | Don't | Do |
 | --- | --- |
-| `… اجازه می‌دهد بسته‌ها را نصب کند، مثل npm و pip.` | `… اجازه می‌دهد بسته‌هایی مثل npm و pip را نصب کند.` |
+| `… برای ساخت سایت از React و Next.` | `… برای ساخت سایت از React و Next استفاده کن.` |
 | `این را در Settings پیدا می‌کنی.` (fine: ends in Persian) | — |
-| `دستور اجرا این است: npm run dev` | `دستور اجرا در بلوک زیر است:` + a code block |
-| `اسم فایل config.json است.` (fine) | — |
+| `کد اصلی این است: print(x)` | `کد اصلی در بلوک زیر است:` + a code block |
+| `اسم این تابع main است.` (fine) | — |
 
 Don't end a block with an English term in parentheses either:
 `سرعت شبکه (Network speed)` → `سرعت شبکه (Network speed) را ببین.`
@@ -72,24 +72,24 @@ are where the order breaks most.
 - Versions, prices with a Latin currency code and measurements that must stay
   Latin go mid-sentence, never at the start or end.
 
-## 5. Code, commands, paths and links
+## 5. Code and links
 
-- Commands, file paths, URLs and anything the user will copy go in a fenced
-  code block on their own lines, introduced by a right-to-left sentence.
+- Code and anything the user will copy go in a fenced code block on their own
+  lines, introduced by a right-to-left sentence.
 - Inline code only mid-sentence, and short.
-- Link text should be right-to-left words: «[راهنمای نصب](https://…)».
+- Link text should be right-to-left words, never a bare address.
 
 ## 6. Headings and tables
 
-- A heading starts with a right-to-left word: `## نصب در Claude Code`, not
-  `## Claude Code نصب`.
+- A heading starts with a right-to-left word: `## راهنمای Claude Code`, not
+  `## Claude Code راهنما`.
 - In a table, every cell that mixes follows rules 1 and 2. A cell that is only
-  a command or only an English name is fine. Put a right-to-left column first.
+  code or only an English name is fine. Put a right-to-left column first.
 
 ## 7. Last resort: the RLM mark
 
 If a block truly must start with Latin text (quoting a file name, a list of
-commands with notes), begin that line with the invisible character U+200F
+code names with notes), begin that line with the invisible character U+200F
 RIGHT-TO-LEFT MARK. Rewording per rule 1 is better; use the mark only when it
 isn't possible. Never put it inside code blocks.
 

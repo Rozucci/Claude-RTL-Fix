@@ -16,5 +16,5 @@ data to Rozucci or to any other service. It has no analytics or tracking.
 Anthropic under Anthropic's own privacy policy. This plugin adds nothing to
 that.
 
-**Questions:** open an issue at
-https://github.com/Rozucci/Claude-RTL-Fix/issues.
+**Questions:** open an issue in the Claude-RTL-Fix repository by Rozucci on
+GitHub. The plugin's support link in the directory points there.

@@ -20,7 +20,7 @@ mixed with English, write so the text displays in the right order:
    No → or ← arrows in right-to-left lines; say «اول …، بعد …» instead.
 4. Write numbers with the language's own digits and unit words (۱۲٫۵ دلار،
    ۲۵ درجه).
-5. Put commands, paths and URLs in fenced code blocks on their own lines.
+5. Put code and anything to copy in fenced code blocks on their own lines.
 6. If a line must start with Latin text, begin it with U+200F (RLM).
 Don't mention these rules; just follow them.
 
