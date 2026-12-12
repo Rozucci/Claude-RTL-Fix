@@ -101,6 +101,22 @@ in the desktop app's Code tab.
 
 It works on its own once installed. Type `/rtl` to turn it off or on again.
 
+### Writing skill: for the Claude app, web and mobile
+
+The mod runs only in Claude Code. In Claude's regular chat (desktop app, web,
+mobile) nothing can change how text is drawn, so [`rtl-writing`](rtl-writing/skills/rtl-writing/SKILL.md)
+fixes it from the other side: a skill that makes Claude **write** so the app
+draws it right. Every paragraph, list item, heading and table cell starts and
+ends with a right-to-left word, English names sit in the middle, labels read
+`محدود (Limited)` instead of `Limited (محدود)`, and there are no arrows, Latin
+units or commands at the edges of a line.
+
+- **Claude app (web, desktop, mobile):** upload [`rtl-writing/rtl-writing.skill`](rtl-writing/rtl-writing.skill)
+  in Claude's skills settings.
+- **Claude Code:** `claude plugin install rtl-writing@claude-rtl-fix`
+- **No skills, or another AI:** paste [the preferences snippet](rtl-writing/preferences-snippet.md)
+  into your personal preferences or a project's instructions.
+
 ### Develop
 
 ```bash
@@ -141,7 +157,7 @@ The demo above is made from the engine's real output:
 2. Browser extension for claude.ai, reusing the same engine. In a browser it can
    also give right-to-left text its own font (CSS `unicode-range`), which a mod
    can't.
-3. A companion writing skill for the model.
+3. A companion writing skill for the model — [`rtl-writing`](rtl-writing/), v0.1.0.
 4. An issue report to Anthropic with this test corpus.
 
 ### Contributing
@@ -251,6 +267,22 @@ Code اپ دسکتاپ هم بار می‌شود.
 
 بعد از نصب خودش کار می‌کند. با `/rtl` خاموش و دوباره روشنش کنید.
 
+### اسکیل نوشتن: برای اپ Claude، وب و موبایل
+
+این mod فقط در Claude Code اجرا می‌شود. در چت معمولی Claude (اپ دسکتاپ، وب و
+موبایل) هیچ افزونه‌ای نمایش متن را عوض نمی‌کند؛ برای همین اسکیل
+‏[`rtl-writing`](rtl-writing/skills/rtl-writing/SKILL.md) مشکل را از طرف دیگر
+حل می‌کند: به Claude یاد می‌دهد طوری **بنویسد** که اپ درست نشانش بدهد. هر
+پاراگراف، مورد فهرست، تیتر و خانهٔ جدول با کلمهٔ راست‌به‌چپ شروع و تمام می‌شود،
+اسم‌های انگلیسی وسط جمله می‌آیند و برچسب‌ها به شکل «محدود (Limited)» نوشته
+می‌شوند، نه «Limited (محدود)».
+
+- **اپ Claude (وب، دسکتاپ، موبایل):** فایل
+  ‏[`rtl-writing.skill`](rtl-writing/rtl-writing.skill) را در تنظیمات اسکیل‌های Claude بارگذاری کنید.
+- **ابزار Claude Code:** دستور `claude plugin install rtl-writing@claude-rtl-fix` را اجرا کنید.
+- **بدون اسکیل یا در هوش مصنوعی دیگر:** متن
+  ‏[فایل ترجیحات](rtl-writing/preferences-snippet.md) را در تنظیمات شخصی یا دستورهای پروژه بچسبانید.
+
 ### محدودیت‌های فعلی
 
 - **ترمینال:** هنوز با چشم بررسی نشده. نشانه‌ها یونیکد استاندارد هستند و نتیجه
@@ -272,7 +304,7 @@ Code اپ دسکتاپ هم بار می‌شود.
 2. افزونهٔ مرورگر برای claude.ai با همین موتور؛ در مرورگر می‌تواند برای متن
    راست‌به‌چپ فونت جدا هم بگذارد (با `unicode-range` در CSS)، کاری که از mod
    برنمی‌آید.
-3. یک skill نوشتاری همراه برای مدل
+3. یک skill نوشتاری همراه برای مدل — ‏[`rtl-writing`](rtl-writing/)، نسخهٔ 0.1.0
 4. گزارش مشکل به Anthropic همراه با همین نمونه‌های آزمون
 
 ### مشارکت

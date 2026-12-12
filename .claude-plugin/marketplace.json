@@ -11,6 +11,11 @@
       "name": "rtl-fix",
       "source": "./claude-code-mod/rtl-fix",
       "description": "Fixes mixed right-to-left (Persian, Arabic, Hebrew, Urdu ...) and English text in Claude Code's transcript"
+    },
+    {
+      "name": "rtl-writing",
+      "source": "./rtl-writing",
+      "description": "A writing skill that makes Claude write mixed right-to-left and English text so it displays in the right order"
     }
   ]
 }
