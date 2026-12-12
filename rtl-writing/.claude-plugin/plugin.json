@@ -9,5 +9,8 @@
   "homepage": "https://github.com/Rozucci/Claude-RTL-Fix",
   "repository": "https://github.com/Rozucci/Claude-RTL-Fix",
   "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/Rozucci/Claude-RTL-Fix/blob/main/rtl-writing/PRIVACY.md",
+  "supportUrl": "https://github.com/Rozucci/Claude-RTL-Fix/issues",
+  "documentationUrl": "https://github.com/Rozucci/Claude-RTL-Fix/blob/main/rtl-writing/README.md",
   "keywords": ["rtl", "bidi", "persian", "farsi", "arabic", "hebrew", "urdu", "skill"]
 }
