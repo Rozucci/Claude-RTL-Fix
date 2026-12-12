@@ -1,7 +1,8 @@
 {
-  "name": "rtl-writing",
+  "name": "rozucci-rtl-writing",
+  "displayName": "RTL Writing (Persian, Arabic, Hebrew, Urdu)",
   "version": "0.1.0",
-  "description": "A writing skill that makes Claude write mixed right-to-left (Persian, Arabic, Hebrew, Urdu ...) and English text so it displays in the right order",
+  "description": "Makes Claude write mixed right-to-left (Persian, Arabic, Hebrew, Urdu ...) and English text so it displays in the right order",
   "author": {
     "name": "Rozucci"
   },

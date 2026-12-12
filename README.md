@@ -111,9 +111,9 @@ ends with a right-to-left word, English names sit in the middle, labels read
 `محدود (Limited)` instead of `Limited (محدود)`, and there are no arrows, Latin
 units or commands at the edges of a line.
 
-- **Claude app (web, desktop, mobile):** upload [`rtl-writing/rtl-writing.skill`](rtl-writing/rtl-writing.skill)
+- **Claude app (web, desktop, mobile):** upload [`rtl-writing.skill`](https://github.com/Rozucci/Claude-RTL-Fix/releases/latest/download/rtl-writing.skill)
   in Claude's skills settings.
-- **Claude Code:** `claude plugin install rtl-writing@claude-rtl-fix`
+- **Claude Code:** `claude plugin install rozucci-rtl-writing@claude-rtl-fix`
 - **No skills, or another AI:** paste [the preferences snippet](rtl-writing/preferences-snippet.md)
   into your personal preferences or a project's instructions.
 
@@ -278,8 +278,8 @@ Code اپ دسکتاپ هم بار می‌شود.
 می‌شوند، نه «Limited (محدود)».
 
 - **اپ Claude (وب، دسکتاپ، موبایل):** فایل
-  ‏[`rtl-writing.skill`](rtl-writing/rtl-writing.skill) را در تنظیمات اسکیل‌های Claude بارگذاری کنید.
-- **ابزار Claude Code:** دستور `claude plugin install rtl-writing@claude-rtl-fix` را اجرا کنید.
+  ‏[`rtl-writing.skill`](https://github.com/Rozucci/Claude-RTL-Fix/releases/latest/download/rtl-writing.skill) را در تنظیمات اسکیل‌های Claude بارگذاری کنید.
+- **ابزار Claude Code:** دستور `claude plugin install rozucci-rtl-writing@claude-rtl-fix` را اجرا کنید.
 - **بدون اسکیل یا در هوش مصنوعی دیگر:** متن
   ‏[فایل ترجیحات](rtl-writing/preferences-snippet.md) را در تنظیمات شخصی یا دستورهای پروژه بچسبانید.
 
